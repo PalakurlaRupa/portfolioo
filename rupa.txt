@@ -1,0 +1,116 @@
+# 👩‍💻 Palakurla Rupa - Portfolio
+
+## 🚀 About Me
+
+I am an Electronics and Communication Engineering student passionate about Embedded Systems, Digital Electronics, and Communication Networks. I enjoy building practical hardware and software solutions and continuously learning new technologies. I am proficient in C, Python, and microcontroller programming, and I am eager to apply my knowledge to real-world engineering challenges.
+
+---
+
+## 🎓 Education
+
+### 🎓 Geethanjali College of Engineering and Technology
+
+**Bachelor of Technology – Electronics and Communication Engineering**
+📅 2020 – 2026
+📊 CGPA: 6.63 / 10
+
+### 🏫 Sri Chaitanya Junior College
+
+**Intermediate (MPC)**
+📊 Marks: 807 / 1000
+
+### 🏫 Sri Chaitanya School
+
+**Secondary School Education**
+📊 GPA: 10.0 / 10.0
+
+---
+
+## 💼 Projects
+
+### 🔍 Fake Currency Detection Using Image Processing
+
+* Developed an automated system to identify counterfeit currency
+* Applied image processing techniques like edge detection and texture analysis
+* Implemented using MATLAB
+* Tools: MATLAB, Image Processing Toolbox
+
+### 🎵 LED VU Meter Using Arduino Uno
+
+* Built LED-based VU meter for audio visualization
+* Programmed Arduino to control LEDs based on audio signals
+* Tools: Arduino Uno, C/C++
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+* C
+* Python
+* Java
+
+### Technologies
+
+* Embedded Systems
+* Arduino
+* Microcontrollers
+* MATLAB
+* Digital Electronics
+
+---
+
+## 📜 Certifications
+
+* Certified Embedded Systems and IoT – NSIC
+* 5G Communication and Implementation – NPTEL
+* Python Essentials – Cisco
+* Network Technician – Cisco
+* 8-bit Microcontrollers – Microchip University
+
+---
+
+## 🎯 Career Objective
+
+To work in a challenging environment where I can enhance my technical skills, contribute to innovative projects, and grow as an Electronics and Communication Engineer.
+
+---
+
+## 🌟 Interests
+
+* 🎧 Listening to Music
+* 🎮 Playing Games
+* ✈️ Traveling
+
+---
+
+## 📫 Contact Me
+
+📍 Hyderabad, India
+📧 Email: [palakurlaroopa@gmail.com](mailto:palakurlaroopa@gmail.com)
+📞 Phone: 8328131183
+💻 GitHub: [https://github.com/rupa-palakurla](https://github.com/rupa-palakurla)
+🔗 LinkedIn: [https://linkedin.com/in/palakurla-rupa](https://linkedin.com/in/palakurla-rupa)
+
+---
+
+## ⭐ Portfolio Highlights
+
+* Embedded Systems Projects
+* Arduino Based Projects
+* Image Processing Applications
+* Communication Systems Learning
+
+---
+
+## 📌 Future Goals
+
+* Build more Embedded Systems Projects
+* Learn IoT and Robotics
+* Contribute to Open Source Projects
+* Gain Industry Experience
+
+---
+
+⭐ **Thank you for visiting my portfolio!**
